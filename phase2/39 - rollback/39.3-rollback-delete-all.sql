@@ -1,0 +1,13 @@
+BEGIN; -- เริ่ม Transaction
+
+-- ลบข้อมูลทั้งหมด
+DELETE FROM employees;
+
+-- ตรวจสอบข้อมูลหลังลบ
+SELECT * FROM employees;
+
+--ย้อนไปจุดเริ่มต้น (ดึงข้อมูลกลับมา)
+ROLLBACK;
+
+-- ตรวจสอบข้อมูลล่าสุด
+SELECT * FROM employees;
